@@ -1,4 +1,12 @@
-A collection of LeetCode questions to ace the coding interview! - Created using [LeetHub v2](https://github.com/arunbhardwaj/LeetHub-2.0)
+# LeetCode 풀이
+
+Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문제 설명과 제출 코드가 있습니다.
+
+[LeetCode 프로필](https://leetcode.com/u/HunNamgung/) · [LeetHub](https://github.com/arunbhardwaj/LeetHub-2.0)
+
+<details>
+<summary>주제별 풀이 목록</summary>
+
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Hash Table
@@ -1131,3 +1139,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0284-peeking-iterator](https://github.com/hun9812/leetcode_problems/tree/master/0284-peeking-iterator) |
 <!---LeetCode Topics End-->
+
+</details>
