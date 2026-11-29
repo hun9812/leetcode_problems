@@ -145,6 +145,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0942-di-string-match](https://github.com/hun9812/leetcode_problems/tree/master/0942-di-string-match) |
 | [0977-squares-of-a-sorted-array](https://github.com/hun9812/leetcode_problems/tree/master/0977-squares-of-a-sorted-array) |
 | [1089-duplicate-zeros](https://github.com/hun9812/leetcode_problems/tree/master/1089-duplicate-zeros) |
+| [1861-rotating-the-box](https://github.com/hun9812/leetcode_problems/tree/master/1861-rotating-the-box) |
 ## Stack
 |  |
 | ------- |
@@ -583,6 +584,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [1207-unique-number-of-occurrences](https://github.com/hun9812/leetcode_problems/tree/master/1207-unique-number-of-occurrences) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/hun9812/leetcode_problems/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
 | [1813-maximum-erasure-value](https://github.com/hun9812/leetcode_problems/tree/master/1813-maximum-erasure-value) |
+| [1861-rotating-the-box](https://github.com/hun9812/leetcode_problems/tree/master/1861-rotating-the-box) |
 | [2267-minimum-difference-in-sums-after-removal-of-elements](https://github.com/hun9812/leetcode_problems/tree/master/2267-minimum-difference-in-sums-after-removal-of-elements) |
 | [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/hun9812/leetcode_problems/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 | [3490-find-the-maximum-length-of-valid-subsequence-i](https://github.com/hun9812/leetcode_problems/tree/master/3490-find-the-maximum-length-of-valid-subsequence-i) |
@@ -1026,6 +1028,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0892-surface-area-of-3d-shapes](https://github.com/hun9812/leetcode_problems/tree/master/0892-surface-area-of-3d-shapes) |
 | [0999-available-captures-for-rook](https://github.com/hun9812/leetcode_problems/tree/master/0999-available-captures-for-rook) |
 | [1030-matrix-cells-in-distance-order](https://github.com/hun9812/leetcode_problems/tree/master/1030-matrix-cells-in-distance-order) |
+| [1861-rotating-the-box](https://github.com/hun9812/leetcode_problems/tree/master/1861-rotating-the-box) |
 ## Monotonic Stack
 |  |
 | ------- |
