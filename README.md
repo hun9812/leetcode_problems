@@ -440,6 +440,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [1154-day-of-the-year](https://github.com/hun9812/leetcode_problems/tree/master/1154-day-of-the-year) |
 | [1160-find-words-that-can-be-formed-by-characters](https://github.com/hun9812/leetcode_problems/tree/master/1160-find-words-that-can-be-formed-by-characters) |
 | [1189-maximum-number-of-balloons](https://github.com/hun9812/leetcode_problems/tree/master/1189-maximum-number-of-balloons) |
+| [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/hun9812/leetcode_problems/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 ## Array
 |  |
 | ------- |
@@ -991,6 +992,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/hun9812/leetcode_problems/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/hun9812/leetcode_problems/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1217-minimum-cost-to-move-chips-to-the-same-position](https://github.com/hun9812/leetcode_problems/tree/master/1217-minimum-cost-to-move-chips-to-the-same-position) |
+| [1864-minimum-number-of-swaps-to-make-the-binary-string-alternating](https://github.com/hun9812/leetcode_problems/tree/master/1864-minimum-number-of-swaps-to-make-the-binary-string-alternating) |
 ## String Matching
 |  |
 | ------- |
