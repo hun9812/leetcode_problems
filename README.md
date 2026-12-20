@@ -65,6 +65,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0929-unique-email-addresses](https://github.com/hun9812/leetcode_problems/tree/master/0929-unique-email-addresses) |
 | [0953-verifying-an-alien-dictionary](https://github.com/hun9812/leetcode_problems/tree/master/0953-verifying-an-alien-dictionary) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/hun9812/leetcode_problems/tree/master/0961-n-repeated-element-in-size-2n-array) |
+| [0981-time-based-key-value-store](https://github.com/hun9812/leetcode_problems/tree/master/0981-time-based-key-value-store) |
 | [0997-find-the-town-judge](https://github.com/hun9812/leetcode_problems/tree/master/0997-find-the-town-judge) |
 | [1002-find-common-characters](https://github.com/hun9812/leetcode_problems/tree/master/1002-find-common-characters) |
 | [1122-relative-sort-array](https://github.com/hun9812/leetcode_problems/tree/master/1122-relative-sort-array) |
@@ -432,6 +433,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0942-di-string-match](https://github.com/hun9812/leetcode_problems/tree/master/0942-di-string-match) |
 | [0944-delete-columns-to-make-sorted](https://github.com/hun9812/leetcode_problems/tree/master/0944-delete-columns-to-make-sorted) |
 | [0953-verifying-an-alien-dictionary](https://github.com/hun9812/leetcode_problems/tree/master/0953-verifying-an-alien-dictionary) |
+| [0981-time-based-key-value-store](https://github.com/hun9812/leetcode_problems/tree/master/0981-time-based-key-value-store) |
 | [1002-find-common-characters](https://github.com/hun9812/leetcode_problems/tree/master/1002-find-common-characters) |
 | [1021-remove-outermost-parentheses](https://github.com/hun9812/leetcode_problems/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/hun9812/leetcode_problems/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -849,6 +851,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0745-find-smallest-letter-greater-than-target](https://github.com/hun9812/leetcode_problems/tree/master/0745-find-smallest-letter-greater-than-target) |
 | [0792-binary-search](https://github.com/hun9812/leetcode_problems/tree/master/0792-binary-search) |
 | [0888-fair-candy-swap](https://github.com/hun9812/leetcode_problems/tree/master/0888-fair-candy-swap) |
+| [0981-time-based-key-value-store](https://github.com/hun9812/leetcode_problems/tree/master/0981-time-based-key-value-store) |
 | [2498-smallest-subarrays-with-maximum-bitwise-or](https://github.com/hun9812/leetcode_problems/tree/master/2498-smallest-subarrays-with-maximum-bitwise-or) |
 ## Design
 |  |
@@ -866,6 +869,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0816-design-hashset](https://github.com/hun9812/leetcode_problems/tree/master/0816-design-hashset) |
 | [0817-design-hashmap](https://github.com/hun9812/leetcode_problems/tree/master/0817-design-hashmap) |
 | [0933-number-of-recent-calls](https://github.com/hun9812/leetcode_problems/tree/master/0933-number-of-recent-calls) |
+| [0981-time-based-key-value-store](https://github.com/hun9812/leetcode_problems/tree/master/0981-time-based-key-value-store) |
 ## Queue
 |  |
 | ------- |
