@@ -510,6 +510,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0349-intersection-of-two-arrays](https://github.com/hun9812/leetcode_problems/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/hun9812/leetcode_problems/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/hun9812/leetcode_problems/tree/master/0414-third-maximum-number) |
+| [0416-partition-equal-subset-sum](https://github.com/hun9812/leetcode_problems/tree/master/0416-partition-equal-subset-sum) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/hun9812/leetcode_problems/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0455-assign-cookies](https://github.com/hun9812/leetcode_problems/tree/master/0455-assign-cookies) |
 | [0463-island-perimeter](https://github.com/hun9812/leetcode_problems/tree/master/0463-island-perimeter) |
@@ -802,6 +803,7 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 | [0300-longest-increasing-subsequence](https://github.com/hun9812/leetcode_problems/tree/master/0300-longest-increasing-subsequence) |
 | [0338-counting-bits](https://github.com/hun9812/leetcode_problems/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/hun9812/leetcode_problems/tree/master/0392-is-subsequence) |
+| [0416-partition-equal-subset-sum](https://github.com/hun9812/leetcode_problems/tree/master/0416-partition-equal-subset-sum) |
 | [0747-min-cost-climbing-stairs](https://github.com/hun9812/leetcode_problems/tree/master/0747-min-cost-climbing-stairs) |
 | [1013-fibonacci-number](https://github.com/hun9812/leetcode_problems/tree/master/1013-fibonacci-number) |
 | [1025-divisor-game](https://github.com/hun9812/leetcode_problems/tree/master/1025-divisor-game) |
@@ -1147,6 +1149,14 @@ Python 풀이를 LeetHub로 기록하고 있습니다. 각 문제 폴더에 문�
 |  |
 | ------- |
 | [0284-peeking-iterator](https://github.com/hun9812/leetcode_problems/tree/master/0284-peeking-iterator) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/hun9812/leetcode_problems/tree/master/0416-partition-equal-subset-sum) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0416-partition-equal-subset-sum](https://github.com/hun9812/leetcode_problems/tree/master/0416-partition-equal-subset-sum) |
 <!---LeetCode Topics End-->
 
 </details>
