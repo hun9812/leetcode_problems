@@ -1,16 +1,18 @@
 class Solution:
     def lengthOfLongestSubstring(self, s: str) -> int:
-        appear = {}
-        check = -1
-        res = 0
-        for i in range(len(s)):
-            cur = s[i]
-            if cur not in appear:
-                appear[cur] = -1
-            res = max(res, i - max(check, appear[cur]))
-            if appear[cur] != -1:
-                check = max(appear[cur], check)
-            appear[cur] = i
-            # print(cur, appear, res, check)
+        char_dict = {}
+        longest_res = 0
+        cur_length = 0
 
-        return res 
+        for i in range(len(s)):
+            if s[i] not in char_dict:
+                cur_length += 1
+                char_dict[s[i]] = i
+            else:
+                longest_res = max(longest_res, cur_length)
+                cur_length = min(cur_length+1, i - char_dict[s[i]])
+                char_dict[s[i]] = i
+
+        longest_res = max(longest_res, cur_length)
+
+        return longest_res
